@@ -27,3 +27,7 @@ This package is generated from Pencil's maintained skill library. It includes fi
 [Product](https://pencil.deals) · [Privacy policy](https://pencil.deals/privacy) · [Service terms](https://pencil.deals/terms)
 
 For support or a security issue, contact support@pencil.deals. Keep credentials and customer data out of public issue reports.
+
+## License
+
+Proprietary. Copyright 2026 PENCIL LLC. All rights reserved. The source is publicly available for inspection; it is not offered under an open-source license. See [LICENSE](LICENSE) for permitted use with Pencil and distribution restrictions.
