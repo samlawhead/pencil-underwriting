@@ -1,0 +1,13 @@
+# Financing and investor economics
+
+`update_loan` uses decimal rates and fees: 6.5% is `0.065`, not `6.5`. An amount and an LTV can conflict; select the user-intended sizing basis rather than sending both. Verify the loan slot, term, amortization, interest-only months, fees, day count, rate curve and any payment override. Overrides can hide the effect of changing a rate; inspect them before interpreting pricing. A summary that omits `rate_curve`, fees or waterfall fields does not establish that they are absent or disabled. Read the complete returned configuration when available; otherwise state that the field is unverified and make dependent conclusions conditional.
+
+The current loan description mentions clearing `rate_curve` with null, but the hosted input schema permits an array only. Do not submit a null that the live schema rejects or assume that an empty array has the same meaning. If a curve must be cleared to accomplish the requested fixed-rate change, identify the contract gap and use a verified supported method before claiming completion.
+
+`get_rates` reports dated public benchmarks in percentage points. Convert units only after identifying the returned field, and distinguish benchmark + spread from a commitment or executable quote. Never infer lender terms from the benchmark alone.
+
+Debt coverage needs the stated NOI period and actual scheduled debt service. Interest-only coverage and amortizing coverage are different. Refinancing depends on the refinance date, forward value/NOI, costs and remaining debt. Loan maturity and the property hold period are separate inputs; never infer the hold from the loan term or claim they match without both values. A loan term ending before a verified planned hold introduces a financing decision, not automatic refinancing proceeds.
+
+For equity waterfalls, preserve contributions and class identities, priority, preferred-return basis and compounding, return of capital, catch-up, promote tiers and fees. Deal-level levered returns are not LP net returns. Do not deduce a GP promote distribution or a guaranteed ordering of LP and deal IRRs from a single levered IRR. A waterfall that was not supplied is unverified; it does not establish that no investor classes or waterfall exist on the deal. Use conditional conclusions until its actual terms and output are available, and do not apply a conventional waterfall in their place.
+
+Only claim investor-specific or monthly results when the applicable engine output is available through a real tool, view or supplied export. The generic hosted `get_pricing` response may not expose those schedules. In that case report verified configuration and available deal economics, with the missing output called out.

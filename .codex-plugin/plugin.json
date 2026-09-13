@@ -1,0 +1,25 @@
+{
+  "name": "pencil-underwriting",
+  "version": "1.1.0",
+  "description": "Underwrite and review commercial real estate in Pencil with five guided workflows and property-specific model guidance.",
+  "author": {
+    "name": "Pencil",
+    "email": "support@pencil.deals",
+    "url": "https://pencil.deals"
+  },
+  "homepage": "https://pencil.deals",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Pencil Underwriting",
+    "shortDescription": "Underwrite and review real estate in Pencil.",
+    "longDescription": "Underwrite and review commercial real estate in Pencil with five guided workflows and property-specific model guidance.",
+    "developerName": "Pencil",
+    "category": "Productivity",
+    "capabilities": [
+      "Write"
+    ],
+    "websiteURL": "https://pencil.deals",
+    "defaultPrompt": "Review a deal in my Pencil workspace and explain the assumptions that drive its returns."
+  }
+}

@@ -1,0 +1,10 @@
+interface:
+  display_name: "Pencil Acquisition"
+  short_description: "Pencil Acquisition for commercial real estate."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "pencil"
+      description: "Pencil commercial real estate underwriting tools"
+      transport: "streamable_http"
+      url: "https://pencil.deals/api/mcp"

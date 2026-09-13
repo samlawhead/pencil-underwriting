@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pencil": {
+      "type": "http",
+      "url": "https://pencil.deals/api/mcp"
+    }
+  }
+}
