@@ -24,4 +24,6 @@ The skills guide source reconciliation, model selection, units, authorized chang
 
 This package is generated from Pencil's maintained skill library. It includes five self-contained skill directories, OpenAI and Claude manifests, and one remote MCP configuration. No customer data, credentials, application backend source or hooks are included.
 
-[Product](https://pencil.deals) · Support: support@pencil.deals
+[Product](https://pencil.deals) · [Privacy policy](https://pencil.deals/privacy) · [Service terms](https://pencil.deals/terms)
+
+For support or a security issue, contact support@pencil.deals. Keep credentials and customer data out of public issue reports.
