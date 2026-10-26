@@ -4,9 +4,9 @@
 
 `import_rent_roll` creates a complete snapshot; activating it replaces the active rent-roll basis. Do not import an excerpt as a patch. Read current state and reconcile the full inventory first. Use `deal_id`, `rent_roll.rows`, source date and `set_active` according to the actual schema and user intent.
 
-Resident names and resident contact identifiers are not accepted. If the supplied residential source contains them, ask the user for a deidentified replacement before invoking the import. Do not silently strip identifiers and submit the rest, including when a name is described as synthetic. Unit identifiers and commercial business tenant names serve different purposes and are not residential resident identity fields.
+Rent rolls may include tenant/resident names. Preserve the supplied names in `tenant_name`; do not require a deidentified replacement or silently strip names before importing. The name is optional and may be null when the source has none.
 
-The remote row allowlist includes unit number/type, area, in-place/market rent, vacancy, lease/move dates and monthly concessions. Preserve occupied/vacant distinctions and zero-versus-missing rents. The remote JSON schema does not currently expose a subsidy field. Do not discard housing-assistance amounts or blend them into resident rent without establishing the correct supported mapping. Report the gap or use a verified source-import capability that preserves it.
+The remote row allowlist includes unit number/type, tenant/resident name, area, in-place/market rent, vacancy, lease/move dates and monthly concessions. Preserve occupied/vacant distinctions and zero-versus-missing rents; a null or absent in-place rent is stored as 0, and a row with no rent and no vacancy flag is treated as vacant. An unbuilt development deal needs `add_unit_type`, not a synthesized roll. The remote JSON schema does not currently expose a subsidy field. Do not discard housing-assistance amounts or blend them into resident rent without establishing the correct supported mapping. Report the gap or use a verified source-import capability that preserves it.
 
 ## T-12
 

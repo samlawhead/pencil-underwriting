@@ -16,7 +16,7 @@ Choose by the deal's actual asset class and strategy. This is model guidance, no
 
 ## Multifamily
 
-Reconcile physical occupancy to economic vacancy; distinguish in-place, market and renovated rents. Preserve concession timing and renovation downtime. Reconcile T-12 tax/insurance to forward assumptions with source dates. Capital improvements belong in capital cash flow rather than silently reducing operating expenses. A residential import needs a complete deidentified roll.
+Reconcile physical occupancy to economic vacancy; distinguish in-place, market and renovated rents. Preserve concession timing and renovation downtime. Reconcile T-12 tax/insurance to forward assumptions with source dates. Capital improvements belong in capital cash flow rather than silently reducing operating expenses. A residential import needs a complete roll with supplied tenant/resident names preserved.
 
 ## Retail
 

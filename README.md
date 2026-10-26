@@ -2,7 +2,7 @@
 
 Five guided workflows for commercial real estate underwriting in Pencil:
 
-- **Intake:** reconcile source documents and import complete, deidentified inputs.
+- **Intake:** reconcile source documents and import complete inputs with tenant/resident names preserved.
 - **Acquisition:** review current economics, assumptions and investment criteria.
 - **Development:** review supported budgets, timelines and stabilization.
 - **Capital structure:** review debt and distinguish deal returns from investor returns.
