@@ -8,6 +8,8 @@ Rent rolls may include tenant/resident names. Preserve the supplied names in `te
 
 The remote row allowlist includes unit number/type, tenant/resident name, area, in-place/market rent, vacancy, lease/move dates and monthly concessions. Preserve occupied/vacant distinctions and zero-versus-missing rents; a null or absent in-place rent is stored as 0, and a row with no rent and no vacancy flag is treated as vacant. An unbuilt development deal needs `add_unit_type`, not a synthesized roll. The remote JSON schema does not currently expose a subsidy field. Do not discard housing-assistance amounts or blend them into resident rent without establishing the correct supported mapping. Report the gap or use a verified source-import capability that preserves it.
 
+Prefer `import_rent_roll_file` or `import_t12_file` when the original source bytes are available. They use the same parsers as the browser and retain source files. `get_import_gates` recomputes the source-unit and statement checks after import. Commercial charge rolls, Argus packs and lease PDFs have dedicated file-import tools. Parsing a PDF or mapping columns alone does not activate a snapshot.
+
 ## T-12
 
 `import_t12` expects monthly `YYYY-MM` entries, not a single annual number relabeled as a month. The schema includes GPI, vacancy loss, concessions, other income, categorized expenses and capex, with optional detailed line items. Losses use positive values in the corresponding loss categories. Do not sum detail plus its subtotal. Preserve the original period and account labels for a reviewable mapping. Reconcile EGI, operating expenses and NOI after import, including source rounding differences.
