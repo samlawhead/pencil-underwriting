@@ -21,6 +21,8 @@
       "Write"
     ],
     "websiteURL": "https://pencil.deals",
+    "logo": "./assets/pencil.png",
+    "composerIcon": "./assets/pencil.png",
     "defaultPrompt": "Review a deal in my Pencil workspace and explain the assumptions that drive its returns."
   }
 }

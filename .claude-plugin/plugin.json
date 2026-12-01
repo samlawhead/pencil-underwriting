@@ -8,5 +8,7 @@
     "email": "support@pencil.deals",
     "url": "https://pencil.deals"
   },
-  "homepage": "https://pencil.deals"
+  "homepage": "https://pencil.deals",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://pencil.deals/docs/claude"
 }
