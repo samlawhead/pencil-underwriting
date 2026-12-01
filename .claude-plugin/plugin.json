@@ -1,14 +1,15 @@
 {
   "name": "pencil-underwriting",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "license": "Proprietary",
-  "description": "Underwrite and review commercial real estate in Pencil with five guided workflows and property-specific model guidance.",
+  "description": "CRE Underwriting Platform",
   "author": {
     "name": "Pencil",
     "email": "support@pencil.deals",
     "url": "https://pencil.deals"
   },
   "homepage": "https://pencil.deals",
+  "displayName": "PENCIL",
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://pencil.deals/docs/claude"
 }

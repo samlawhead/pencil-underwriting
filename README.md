@@ -1,4 +1,6 @@
-# Pencil Underwriting 1.1.0
+# PENCIL
+
+CRE Underwriting Platform
 
 Five guided workflows for commercial real estate underwriting in Pencil:
 
